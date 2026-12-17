@@ -1,0 +1,8 @@
+platform,url,author,caption,plays,likes,comments,shares,duration,date,followers,median_views
+tiktok,https://example.test/t/1,smallbiz_finance,How private equity buys a $100M company with only $40M,1.2M,98k,2.1k,31k,41,2026-12-10T14:00:00Z,38k,22k
+tiktok,https://example.test/t/2,bigfinance,3 mistakes new investors make,420k,12k,300,900,33,2026-12-11T14:00:00Z,2.1M,380k
+tiktok,https://example.test/t/3,landlord_lee,Cap rate explained in 30 seconds,610k,41k,1.4k,12k,31,2026-12-09T09:00:00Z,61k,48k
+instagram,https://example.test/i/1,reelmoney,Stop saving: do this instead,95k,3k,80,200,28,2026-12-08T09:00:00Z,150k,90k
+instagram,https://example.test/i/2,flipqueen,Why the rich never pay tax? the truth,300k,15k,900,6k,44,2026-12-12T20:00:00Z,22k,9k
+tiktok,https://example.test/t/1,dup,duplicate url should be dropped,1,1,1,1,10,2026-12-10T14:00:00Z,1,1
+tiktok,https://example.test/t/9,longvid,A 12 minute podcast clip about the economy,2M,5k,100,100,720,2026-12-01T09:00:00Z,1M,1M

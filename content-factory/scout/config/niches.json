@@ -1,0 +1,162 @@
+{
+  "_note": "Pillars = what each account covers. Queries drive YouTube/TikTok/IG search; keywords drive the niche-fit score. Edit freely \u2014 this file is the only place topics live. Apify actor ids/inputs are placeholders: pick the actors you pay for and check one run's raw output (see README).",
+  "pillars": {
+    "private-equity": {
+      "accounts": [
+        "thomas-nolan-finance",
+        "explainer"
+      ],
+      "queries": [
+        "how private equity works",
+        "leveraged buyout explained",
+        "private equity vs venture capital",
+        "how PE firms make money"
+      ],
+      "keywords": [
+        "private equity",
+        "lbo",
+        "leveraged buyout",
+        "buyout",
+        "ebitda",
+        "carried interest",
+        "portfolio company",
+        "debt",
+        "exit"
+      ],
+      "subreddits": [
+        "financialcareers",
+        "investing",
+        "privateequity"
+      ]
+    },
+    "real-estate": {
+      "accounts": [
+        "thomas-nolan-finance",
+        "explainer"
+      ],
+      "queries": [
+        "cap rate explained",
+        "how to underwrite a rental property",
+        "house hacking",
+        "DSCR loan explained",
+        "commercial real estate for beginners"
+      ],
+      "keywords": [
+        "cap rate",
+        "noi",
+        "dscr",
+        "rental",
+        "multifamily",
+        "cash on cash",
+        "underwrit",
+        "commercial real estate",
+        "syndication"
+      ],
+      "subreddits": [
+        "realestateinvesting",
+        "CommercialRealEstate",
+        "RealEstate"
+      ]
+    },
+    "investing": {
+      "accounts": [
+        "thomas-nolan-finance",
+        "explainer"
+      ],
+      "queries": [
+        "how the rich use debt",
+        "index funds explained",
+        "compound interest explained",
+        "how bonds work",
+        "what is a REIT"
+      ],
+      "keywords": [
+        "index fund",
+        "etf",
+        "compound",
+        "bond",
+        "reit",
+        "dividend",
+        "portfolio",
+        "dollar cost",
+        "yield",
+        "buy borrow die"
+      ],
+      "subreddits": [
+        "investing",
+        "personalfinance",
+        "Bogleheads"
+      ]
+    },
+    "finance-careers": {
+      "accounts": [
+        "thomas-nolan-finance"
+      ],
+      "queries": [
+        "investment banking day in the life",
+        "how to break into private equity",
+        "finance internship recruiting",
+        "real estate private equity career"
+      ],
+      "keywords": [
+        "investment banking",
+        "private equity",
+        "internship",
+        "recruiting",
+        "analyst",
+        "associate",
+        "modeling",
+        "career"
+      ],
+      "subreddits": [
+        "FinancialCareers",
+        "CFA"
+      ]
+    },
+    "military-personal-finance": {
+      "accounts": [
+        "thomas-nolan-finance"
+      ],
+      "queries": [
+        "BAH explained",
+        "TSP for beginners",
+        "VA loan explained",
+        "blended retirement system explained"
+      ],
+      "keywords": [
+        "bah",
+        "tsp",
+        "va loan",
+        "blended retirement",
+        "brs",
+        "military",
+        "scra",
+        "pcs",
+        "servicemember"
+      ],
+      "subreddits": [
+        "MilitaryFinance",
+        "army",
+        "personalfinance"
+      ]
+    }
+  },
+  "apify": {
+    "tiktok": {
+      "actor": "CHOOSE/tiktok-actor",
+      "input": {
+        "searchQueries": [
+          "{query}"
+        ],
+        "resultsPerPage": "{limit}"
+      }
+    },
+    "instagram": {
+      "actor": "CHOOSE/instagram-actor",
+      "input": {
+        "search": "{query}",
+        "resultsLimit": "{limit}"
+      }
+    }
+  }
+}

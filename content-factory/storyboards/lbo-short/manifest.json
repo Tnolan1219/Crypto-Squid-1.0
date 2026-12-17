@@ -1,0 +1,19 @@
+{
+  "slug": "lbo-debt",
+  "account": "explainer",
+  "pillar": "private-equity",
+  "topic": "How PE buys a company with its own debt (LBO)",
+  "hook_type": "how_it_works",
+  "style": "kurzgesagt",
+  "length_s": 48,
+  "refs": [],
+  "facts_verified": false,
+  "gates": {
+    "G1": null,
+    "G2": null,
+    "G3": null,
+    "G4": null,
+    "G5": null
+  },
+  "posts": []
+}

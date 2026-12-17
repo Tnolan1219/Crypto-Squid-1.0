@@ -1,0 +1,8 @@
+account,platform,title,published_at,hook_type,topic,style,length_s,views,avg_view_pct,hold_3s_pct,likes,shares,saves,follows
+explainer,tiktok,LBO in 45s,2026-12-01,how_it_works,private-equity,kurzgesagt,45,52000,78,74,3100,900,700,210
+explainer,tiktok,Cap rate in 40s,2026-12-03,how_it_works,real-estate,kurzgesagt,40,31000,74,71,1900,500,600,120
+explainer,tiktok,REIT vs rental,2026-12-05,versus,real-estate,kurzgesagt,38,18000,69,66,800,150,200,40
+explainer,tiktok,Buy borrow die,2026-12-07,reveal,investing,blueprint,52,9000,52,48,300,40,60,10
+explainer,tiktok,Bond yields,2026-12-09,question,investing,blueprint,55,7000,49,45,250,30,40,8
+explainer,tiktok,How PE exits,2026-12-10,how_it_works,private-equity,kurzgesagt,43,44000,76,72,2500,700,650,160
+explainer,tiktok,DSCR loans,2026-12-12,question,real-estate,blueprint,50,6000,47,44,200,20,30,5
